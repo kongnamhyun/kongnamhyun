@@ -1,7 +1,5 @@
 # 공남현 (Kong Namhyun)
 
-실물 로봇과 LLM Agent를 직접 만들고, 실험 수치로 검증합니다.
-전주대학교 인공지능학과 4학년 (2027.02 졸업 예정)
 
 ## 주요 프로젝트
 
@@ -13,7 +11,7 @@
 | [동굴 수색 로봇](https://github.com/kongnamhyun/go2-cave-slam-nav2) | 팀 프로젝트. Unitree Go2 시뮬레이션, SLAM·Nav2·YOLO 조난자 탐지 |
 | [병원 백신 배송 로봇](https://github.com/kongnamhyun/capstone_team3) | 팀 프로젝트. 자연어 명령을 LLM으로 해석하는 TurtleBot3 배송 시뮬레이션 |
 
-로봇 팔(SO-ARM101) VLA (팀 프로젝트): GR00T N1.7을 시연 153개로 학습해 실물 평가 36회 중 33회 성공 (고정 위치 3곳 조건)
+로봇 팔(SO-ARM101) VLA기반 프로젝트: GR00T N1.7을 시연 153개로 학습해 실물 평가 36회 중 33회 성공 (고정 위치 3곳 조건)
 
 ## 기술
 
