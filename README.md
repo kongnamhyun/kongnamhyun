@@ -19,4 +19,5 @@ Python · LangChain · RAG · Ollama · KoELECTRA · LeRobot · Isaac Sim · ROS
 
 ## 링크
 
-[포트폴리오](https://github.com/kongnamhyun/portfolio) · kongnamhyun@naver.com
+[포트폴리오](https://github.com/kongnamhyun/portfolio) · namhyun415@gmail.com
+
